@@ -7,7 +7,7 @@
         <Version>1.1.0.0</Version>
         <Authors>modlist.org</Authors>
         <Company>modlist.org</Company>
-        <Copyright>Copyright © 2026 modlist.org</Copyright>
+        <Copyright>Copyright © 2027 modlist.org</Copyright>
         <LangVersion>latest</LangVersion>
         <Configurations>Debug_ML;Release_ML</Configurations>
     </PropertyGroup>
